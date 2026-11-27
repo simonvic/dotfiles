@@ -14,6 +14,41 @@
 		]
 	},
 
+	"lipsum1_2": {
+		"prefix": "lipsum1_2",
+		"body": [
+			"Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Ut purus elit, vestibulum ut, placerat ac, adipiscing vitae, felis."
+		]
+	},
+
+	"lipsum1_3": {
+		"prefix": "lipsum1_3",
+		"body": [
+			"Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Ut purus elit, vestibulum ut, placerat ac, adipiscing vitae, felis. Curabitur dictum gravida mauris."
+		]
+	},
+
+	"lipsum1_4": {
+		"prefix": "lipsum1_4",
+		"body": [
+			"Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Ut purus elit, vestibulum ut, placerat ac, adipiscing vitae, felis. Curabitur dictum gravida mauris. Nam arcu libero, nonummy eget, consectetuer id, vulputate a, magna."
+		]
+	},
+
+	"lipsum1_5": {
+		"prefix": "lipsum1_5",
+		"body": [
+			"Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Ut purus elit, vestibulum ut, placerat ac, adipiscing vitae, felis. Curabitur dictum gravida mauris. Nam arcu libero, nonummy eget, consectetuer id, vulputate a, magna. Donec vehicula augue eu neque."
+		]
+	},
+
+	"lipsum1_6": {
+		"prefix": "lipsum1_6",
+		"body": [
+			"Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Ut purus elit, vestibulum ut, placerat ac, adipiscing vitae, felis. Curabitur dictum gravida mauris. Nam arcu libero, nonummy eget, consectetuer id, vulputate a, magna. Donec vehicula augue eu neque. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas."
+		]
+	},
+
 	"lipsum2": {
 		"prefix": "lipsum2",
 		"body": [
