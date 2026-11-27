@@ -1,6 +1,7 @@
 @import "simonvic/glass"
 
 window {
+	location: south;
 	anchor: south;
 	y-offset: 25%;
 }
