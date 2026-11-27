@@ -229,11 +229,11 @@ function M.build_groups(palette)
 		DiffDelete                         = { bg = p.deleted__3, },
 
 		------------------------------------------------------------------------ signs & diagnostics
-		DiagnosticOk                       = {},
-		DiagnosticError                    = {},
-		DiagnosticWarn                     = {},
-		DiagnosticInfo                     = {},
-		DiagnosticHint                     = {},
+		DiagnosticError                    = { fg = p.error },
+		DiagnosticWarn                     = { fg = p.warn },
+		DiagnosticInfo                     = { fg = p.info },
+		DiagnosticHint                     = { fg = p.hint },
+		DiagnosticOk                       = { fg = p.ok },
 		DiagnosticSignError                = { bg = p.zdepth_1, fg = p.error },
 		DiagnosticSignWarn                 = { bg = p.zdepth_1, fg = p.warn },
 		DiagnosticSignInfo                 = { bg = p.zdepth_1, fg = p.info },
