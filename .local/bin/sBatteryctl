@@ -385,8 +385,8 @@ function power() {
 	fi
 	case $1 in
 		auto) sudo tlp start ;;
-		ac) sudo tlp ac ;;
-		bat) sudo tlp bat ;;
+		perf) sudo tlp ac ;;
+		bal) sudo tlp bat ;;
 		sav) sudo tlp power-saver ;;
 		*)
 			printUsage
@@ -407,10 +407,10 @@ function power() {
 	local timeout=3500
 	local icon=""
 	case "$mode" in
-		*AC) icon="power-profile-performance-symbolic" ;;
-		*AC*manual*) icon="power-profile-performance-symbolic" ;;
-		*BAT) icon="power-profile-balanced-symbolic" ;;
-		*BAT*manual*) icon="power-profile-balanced-symbolic" ;;
+		*PRF) icon="power-profile-performance-symbolic" ;;
+		*PRF*manual*) icon="power-profile-performance-symbolic" ;;
+		*BAL) icon="power-profile-balanced-symbolic" ;;
+		*BAL*manual*) icon="power-profile-balanced-symbolic" ;;
 		*SAV) icon="power-profile-power-saver-symbolic" ;;
 	esac
 	sendNotification "$icon" "$timeout" "$urgency" "$title" "$body"
@@ -431,8 +431,8 @@ function printUsage() {
 	current                     # Show current information on the battery
 	wakelock toggle [on|off]    # Toggle on/off the wakelock
 	wakelock status             # Print current wakelock status
-	power <auto|ac|bat|sav>     # Set power mode to auto, AC, battery or power
-	                              saving
+	power <auto|perf|bal|sav>   # Set power mode to auto, performance, balanced
+	                              or power saving
 
 - Abbreviations
 	m = monitor
