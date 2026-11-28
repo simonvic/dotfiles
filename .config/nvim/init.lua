@@ -1,5 +1,5 @@
 require("simonvic.settings")
 require("simonvic.keybindings").apply()
-require("simonvic.plugins").setup_with_lazy()
+require("simonvic.plugins").setup()
 vim.cmd.colorscheme("simonvic_ruby")
 require("simonvic.extra_languages")
