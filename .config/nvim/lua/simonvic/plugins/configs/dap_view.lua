@@ -24,11 +24,11 @@ return function()
 			default_section = "repl",
 		},
 		windows = {
-			position = "below",
-			size = 0.33,
+			position = "right",
+			size = 0.50,
 			terminal = {
 				position = "below",
-				size = 0.25
+				size = 0.50
 			},
 		},
 		icons = {
