@@ -521,17 +521,18 @@ function M.build_groups(palette)
 		NeoTreeTitleBar                    = { link = "WinBar" },
 
 		------------------------------------------------------------------------ Scrollbar
-		ScrollbarHandle                    = { bg = p.accent__3 },
+		ScrollbarTrack                     = { bg = p.zdepth_1, fg = p.text },
+		ScrollbarThumb                     = { bg = p.accent__3 },
 		ScrollbarError                     = { fg = p.error },
 		ScrollbarWarn                      = { fg = p.warn },
 		ScrollbarInfo                      = { fg = p.info },
 		ScrollbarHint                      = { fg = p.hint },
-		ScrollbarErrorHandle               = { bg = p.accent__3, fg = p.error },
-		ScrollbarWarnHandle                = { bg = p.accent__3, fg = p.warn },
-		ScrollbarInfoHandle                = { bg = p.accent__3, fg = p.info },
-		ScrollbarHintHandle                = { bg = p.accent__3, fg = p.hint },
-		ScrollbarMiscHandle                = { bg = p.accent__3, fg = "#9876AA" },
-		ScrollbarSearchHandle              = { bg = p.accent__3, fg = p.ok },
+		ScrollbarErrorThumb                = { bg = p.accent__3, fg = p.error },
+		ScrollbarWarnThumb                 = { bg = p.accent__3, fg = p.warn },
+		ScrollbarInfoThumb                 = { bg = p.accent__3, fg = p.info },
+		ScrollbarHintThumb                 = { bg = p.accent__3, fg = p.hint },
+		ScrollbarMiscThumb                 = { bg = p.accent__3, fg = "#9876AA" },
+		ScrollbarSearchThumb               = { bg = p.accent__3, fg = p.ok },
 
 		------------------------------------------------------------------------ Noice
 		NoiceCursor                        = { bg = p.accent },

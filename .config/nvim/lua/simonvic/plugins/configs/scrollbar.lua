@@ -1,13 +1,19 @@
 return function()
 	require("scrollbar").setup({
-		set_highlights = false,
-		handlers = {
-			cursor = false
+		providers = {
+			cursor = false,
+			marks = false,
+			gitsigns = false,
 		},
-		excluded_buftypes = {},
-		excluded_filetypes = {
-			"prompt",
-			"TelescopePrompt",
+		minimap = {
+			enabled = false,
 		},
+		exclude = {
+			buftypes = {},
+			filetypes = {
+				"prompt",
+				"TelescopePrompt",
+			},
+		}
 	})
 end
