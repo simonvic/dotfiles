@@ -59,6 +59,7 @@ M.fn = {
 	toggle_sign_column          = function() vim.opt.signcolumn = vim.opt.signcolumn:get() == "no" and signcolumn or "no" end,
 	toggle_line_number          = function() vim.opt.number = not vim.opt.number:get() end,
 	toggle_relative_number      = function() vim.opt.relativenumber = not vim.opt.relativenumber:get() end,
+	toggle_wrap                 = function() vim.opt.wrap = not vim.opt.wrap:get() end,
 	toggle_inlay_hints          = function() vim.lsp.inlay_hint.enable(not vim.lsp.inlay_hint.is_enabled()) end,
 	toggle_document_colors      = function() vim.lsp.document_color.enable(not vim.lsp.document_color.is_enabled()) end,
 
@@ -301,6 +302,7 @@ M.mappings = {
 	{ m.n___, "<Leader>uS",                         function() M.fn.toggle_sign_column() end,        { desc = "Toggle signs column" } },
 	{ m.n___, "<Leader>un",                         function() M.fn.toggle_relative_number() end,    { desc = "Toggle relative number column" } },
 	{ m.n___, "<Leader>uN",                         function() M.fn.toggle_line_number() end,        { desc = "Toggle number column" } },
+	{ m.n___, "<Leader>uw",                         function() M.fn.toggle_wrap() end,               { desc = "Toggle word wrap" } },
 	{ m.n___, "<Leader>uh",                         function() M.fn.toggle_inlay_hints() end,        { desc = "Toggle lsp inlay hints" } },
 	{ m.n___, "<Leader>uc",                         function() M.fn.toggle_document_colors() end,    { desc = "Toggle lsp document colors" } },
 	{ m.n___, "<Leader>uZ",                         function() M.fn.zen_mode() end,                  { desc = "Toggle zen mode" } },
